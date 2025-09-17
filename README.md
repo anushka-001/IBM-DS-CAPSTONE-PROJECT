@@ -1,0 +1,76 @@
+# 🚀 Applied Data Science Capstone
+
+This Capstone is the 10th (final) course in IBM Data Science Professional Certificate specialization, and it actually summarizes in the form of project all materials that have been learned during this specialization.
+
+## 📄 Project Background
+
+SpaceX is the most successful company of the commercial space age, making space travel affordable. The company advertises Falcon 9 rocket launches on its website, with a cost of 62 million dollars; other providers cost upward of 165 million dollars each, much of the savings is because SpaceX can reuse the first stage. Therefore, if we can determine if the first stage will land, we can determine the cost of a launch. Based on public information and machine learning models, we are going to predict if SpaceX will reuse the first stage.
+
+## 📄 Questions to be answered
+
+* How do variables such as payload mass, launch site, number of flights, and orbits affect the success of the first stage landing?
+* Does the rate of successful landings increase over the years?
+* What is the best algorithm that can be used for binary classification in this case?
+
+## 📄 Methodology
+
+### 1. Data collection methodology
+
+* Using SpaceX Rest API
+* Using Web Scrapping from Wikipedia
+
+### 2. Performed data wrangling
+
+* Filtering the data
+* Dealing with missing values
+* Using One Hot Encoding to prepare the data to a binary classification
+
+### 3. Performed exploratory data analysis (EDA) using visualization and SQL
+
+### 4. Performed interactive visual analytics using Folium and Plotly Dash
+
+### 5. Performed predictive analysis using classification models
+
+* Building, tuning and evaluation of classification models to ensure the best results
+
+## 📁 Project Structure
+
+- `Data Collection API.ipynb` - Collecting SpaceX launch data using REST API
+- `Data Collection with Web Scraping.ipynb` - Web scraping additional data from Wikipedia
+- `Data Wrangling.ipynb` - Data cleaning and preprocessing
+- `EDA with Data Visualization.ipynb` - Exploratory data analysis with visualizations
+- `EDA with SQL.ipynb` - SQL-based exploratory data analysis
+- `Interactive Visual Analytics with Folium.ipynb` - Interactive maps and visualizations
+- `Machine Learning Prediction.ipynb` - Machine learning models for landing prediction
+- `spacex_dash_app.py` - Interactive Plotly Dash web application
+
+## 🚀 Getting Started
+
+1. Install the required dependencies:
+```bash
+pip install -r requirements.txt
+```
+
+2. Run the Jupyter notebooks in order:
+   - Start with data collection notebooks
+   - Proceed with data wrangling
+   - Follow with EDA notebooks
+   - End with machine learning prediction
+
+3. Launch the interactive dashboard:
+```bash
+python spacex_dash_app.py
+```
+
+## 📊 Data Sources
+
+- SpaceX REST API: https://api.spacexdata.com/v4/launches
+- Wikipedia SpaceX launch data
+- Additional launch site information
+
+## 🎯 Key Findings
+
+- Landing success rate analysis by various factors
+- Cost implications of reusable rockets
+- Machine learning model performance comparison
+- Interactive visualizations for data exploration
